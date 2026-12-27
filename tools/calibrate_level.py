@@ -52,7 +52,7 @@ def main() -> None:
     from cflib.crazyflie import Crazyflie
     from cflib.crazyflie.log import LogConfig
     from cflib.crazyflie.syncCrazyflie import SyncCrazyflie
-    from fly import URI, TRIM_FILE, TRIM_MAX
+    from fly import TRIM_FILE, TRIM_MAX, URI
 
     cflib.crtp.init_drivers()
     samples = []
