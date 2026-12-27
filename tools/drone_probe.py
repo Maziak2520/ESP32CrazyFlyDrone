@@ -39,7 +39,7 @@ for i in range(10):
                 echoes += 1
             elif pkt[0] >> 4 == 2 and pkt[1] == TOC_GET_INFO_V2:
                 params, crc = struct.unpack("<HI", pkt[2:8])
-    except socket.timeout:
+    except TimeoutError:
         pass
 
 print(f"echo {echoes}/10")

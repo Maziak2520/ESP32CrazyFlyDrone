@@ -6,3 +6,7 @@ It routes the task to a playbook, loads supporting skills progressively, prefers
 and requires evidence against the real artifact. Canonical skills are adapted from Lauren Tan's pstack.
 If native skill discovery is unavailable, read that SKILL.md and its selected playbook manually.
 <!-- potetos-for-everyone:end -->
+
+## Verify
+
+`make check` is the one offline gate (Python syntax, shell syntax, JSON configs in `tools/`). Flight behaviour needs the real drone.

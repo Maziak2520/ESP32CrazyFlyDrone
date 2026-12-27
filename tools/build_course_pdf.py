@@ -9,6 +9,7 @@ Usage:  python3 tools/build_course_pdf.py
 """
 import math
 import os
+
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.pdfgen import canvas
